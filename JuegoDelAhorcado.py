@@ -29,16 +29,16 @@ while errores < 6 and "_" in oculta:
 
         errores += 1
 
-        print("❌ Letra incorrecta")
+        print(" Letra incorrecta")
 
 if "_" not in oculta:
 
-    print("\n🎉 ¡Ganaste!")
+    print("\n ¡Ganaste!")
 
     print("La palabra era:", palabra)
 
 else:
 
-    print("\n💀 Perdiste")
+    print("\n Perdiste")
 
     print("La palabra era:", palabra)
