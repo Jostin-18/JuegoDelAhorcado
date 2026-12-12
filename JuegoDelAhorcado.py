@@ -3,9 +3,11 @@ print("=================================")
 print("      JUEGO DEL AHORCADO")
 print("=================================")
 
-palabras = ["sol", "quito", "programacion", "computadora", "raptor"]
+def obtener_palabra():
+    palabras = ["sol", "quito", "programacion", "computadora", "raptor"]
+    return random.choice(palabras)
 
-palabra = random.choice(palabras)
+palabra = obtener_palabra()
 
 oculta = ["_"] * len(palabra)
 
