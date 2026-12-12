@@ -65,14 +65,6 @@ Adivinar la palabra secreta antes de cometer 6 errores.
 - Librería `random`
 - Visual Studio Code
 
-##  Estructura del proyecto
-
-```text
-Juego-del-Ahorcado/
-│
-├── ahorcado.py
-└── README.md
-```
 
 ## Instalación y ejecución
 
